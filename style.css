@@ -1,0 +1,6 @@
+:root{color-scheme:light dark}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;max-width:720px;margin:0 auto;padding:32px 20px 64px;line-height:1.7;color:#1c1c1e;background:#fff}
+@media (prefers-color-scheme:dark){body{color:#f2f2f7;background:#000}a{color:#64a8ff}}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:20px;margin-top:32px}
+.muted{color:#8e8e93;font-size:14px}hr{border:none;border-top:1px solid #8884;margin:40px 0}
+nav a{margin-right:16px}
